@@ -12,13 +12,13 @@ if(vol >= 0):
     if(vol <= 6):
         sum = vol * 2
         print(f"À payer : {sum:.2f} DH")
-    elif(vol <= 14):
+    elif(vol <= 20):
         vol1 = vol - 6
         sum = 6 * 2 + vol1 * 5
         print(f"À payer : {sum:.2f} DH")
     else:
-        vol2 = vol - 14 - 6
-        sum = (6 * 2) + (14 * 5) + (vol2 * 8)
+        vol1 = vol - 20
+        sum = (6 * 2) + (14 * 5) + (vol1 * 8)
         print(f"À payer : {sum:.2f} DH")
 else:
     print("erreur")
