@@ -7,7 +7,7 @@ def factorielle(n):
         i = i - 1
     return n
         
-print (factorielle(0))
+print (factorielle(5))
 
 
 
@@ -41,3 +41,4 @@ print(est_carre_parfait(81))
 #     return False
 # print(est_carre_parfait(49))
 # print(est_carre_parfait(50))
+
